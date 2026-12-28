@@ -12,7 +12,7 @@
 
 Medium-level technical course student who seeks more and more about the field of computer science
 
-🔭 &nbsp;I'm currently working on **WebSites and GAC**  
+🔭 &nbsp;I'm currently working on **WebSites**  
 🌱 &nbsp;I'm currently learning **SQL, WebSites and Linux Distributions**  
 💬 &nbsp;Ask me about **Linux, WebSite and Tools**  
 😄 &nbsp;Pronouns: **He/Him**
